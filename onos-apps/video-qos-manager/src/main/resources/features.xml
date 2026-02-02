@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Karaf Features Descriptor for Video QoS Manager
+  
+  This file tells Apache Karaf (ONOS runtime) how to install
+  the video-qos-manager bundle along with its dependencies.
+-->
+<features xmlns="http://karaf.apache.org/xmlns/features/v1.4.0"
+          name="video-qos-manager-${project.version}"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://karaf.apache.org/xmlns/features/v1.4.0 http://karaf.apache.org/xmlns/features/v1.4.0">
+
+    <repository>mvn:org.onosproject/onos-features/${onos.version}/xml/features</repository>
+
+    <feature name="video-qos-manager" version="${project.version}"
+             description="Video Traffic QoS Manager for SDN">
+        <!-- 
+          Required ONOS core features - these will be auto-resolved by ONOS
+          from its own feature repository when the app is activated
+        -->
+        <feature>onos-api</feature>
+        
+        <!-- Our application bundle -->
+        <bundle>mvn:${project.groupId}/${project.artifactId}/${project.version}</bundle>
+    </feature>
+
+</features>

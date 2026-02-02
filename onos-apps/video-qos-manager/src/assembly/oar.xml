@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.1.0 http://maven.apache.org/xsd/assembly-2.1.0.xsd">
+    <id>oar</id>
+    <formats>
+        <format>zip</format>
+    </formats>
+    <includeBaseDirectory>false</includeBaseDirectory>
+    
+    <fileSets>
+        <!-- Include app.xml at root -->
+        <fileSet>
+            <directory>${project.build.directory}/oar</directory>
+            <outputDirectory>/</outputDirectory>
+            <includes>
+                <include>app.xml</include>
+            </includes>
+        </fileSet>
+        
+        <!-- Include bundle JAR in m2 structure -->
+        <fileSet>
+            <directory>${project.build.directory}/oar/m2</directory>
+            <outputDirectory>/m2</outputDirectory>
+            <includes>
+                <include>**/*.jar</include>
+                <include>**/*.xml</include>
+            </includes>
+        </fileSet>
+    </fileSets>
+</assembly>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<app name="org.onosproject.video-qos-manager" 
+     origin="SDN Video QoS Project" 
+     version="${project.version}"
+     category="Traffic Steering" 
+     url="http://onosproject.org"
+     title="Video QoS Manager"
+     readme="ONOS Application for Video Traffic QoS Management.
+        Supports: WebRTC (UDP 5000-6000), QUIC (UDP 443), RTMP (TCP 1935), RTSP (TCP 554).
+        Maps traffic to OVS queues: Queue0=BestEffort, Queue1=LowLatency, Queue2=HighThroughput."
+     apps="org.onosproject.openflow-base,org.onosproject.hostprovider,org.onosproject.lldpprovider">
+    <description>ONOS Application for Video Traffic QoS Management</description>
+    <artifact>mvn:${project.groupId}/${project.artifactId}/${project.version}</artifact>
+</app>

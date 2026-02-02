@@ -1,0 +1,48 @@
+# Build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.oar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# LaTeX auxiliary files
+*.aux
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Old/backup files
+BaoCao_ThietKeQuanTriMangIP.tex
